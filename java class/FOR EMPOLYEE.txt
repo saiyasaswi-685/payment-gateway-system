@@ -1,0 +1,23 @@
+FOR EMPOLYEE
+
+string name;
+String company;
+int age;
+double float;
+String contact;
+String dress code;
+String e-mail id;
+char gender;
+String joining year;
+int experience
+int working hours per day
+ 
+
+FOR COMPLAINT DETAIL
+
+String name;
+String company;
+double time;
+String date;
+
+
